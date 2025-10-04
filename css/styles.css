@@ -1,0 +1,57 @@
+
+body{
+
+    font-family: Arial, Helvetica, sans-serif;  
+    font-size: 150%;
+
+}
+
+header{
+    background-color: rgba(0, 157, 255, 0.602);
+}
+
+nav{
+    background-color: lightblue;
+    text-align: center;
+}
+
+main{
+    background-color: lightblue;
+    font-size: 100%;
+}
+
+footer{
+    background-color: lightgray;
+    text-align: center;
+}
+
+li{
+    display: inline-block;
+    text-align: center;
+    width: 300px;
+}
+
+h1{
+    text-align: center;
+    font-family: Georgia, 'Times New Roman', serif;
+    color: darkblue;
+}
+
+p{
+    line-height: 1.6;
+}
+
+img:not(.header-image){
+    display: inline-block;
+    height: 120px;
+    width: 100px;
+}
+div{
+    text-align: center;
+}
+
+.header-image{
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+}
